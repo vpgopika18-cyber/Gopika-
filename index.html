@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Digital Portfolio • Photographer</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- Navigation -->
+
+  <header>
+
+    <nav class="nav">
+
+      <h1 class="logo">My <span class="highlight">Portfolio</span></h1>
+
+      <div class="links">
+
+        <a href="#about">About</a>
+
+        <a href="#gallery">Gallery</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#contact">Contact</a>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <img src="images/your-photo.jpg" alt="Photographer" class="profile-pic">
+
+    <h2>Hello, I'm Gopika <span class="highlight">Photographer</span></h2>
+
+    <p>Capturing beautiful moments through my lens. Specialized in portraits, events, and creative photography.</p>
+
+  </section>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I am a passionate photographer with years of experience in portrait, nature, and event photography. 
+
+      I believe every picture tells a story, and my goal is to capture emotions that last forever.
+
+    </p>
+
+  </section>
+
+  <!-- Gallery -->
+
+  <section id="gallery">
+
+    <h2>My Work</h2>
+
+    <div class="grid">
+
+      <div class="card">📸 Portrait</div>
+
+      <div class="card">🌆 Nature</div>
+
+      <div class="card">🎉 Events</div>
+
+      <div class="card">👗 Fashion</div>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skill"><p>Photography - 95%</p><div class="bar"><div class="fill" style="--pct:95%"></div></div></div>
+
+    <div class="skill"><p>Photo Editing - 85%</p><div class="bar"><div class="fill" style="--pct:85%"></div></div></div>
+
+    <div class="skill"><p>Lighting - 80%</p><div class="bar"><div class="fill" style="--pct:80%"></div></div></div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="return handleSubmit(event)">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="msg" rows="5" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Email</button>
+
+    </form>
+
+    <p>Or reach me on WhatsApp: 
+
+      <a id="whats" href="https://wa.me/9342337891" target="_blank" class="highlight">
+
+        +91 93423 37891
+
+      </a>
+
+    </p>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>&copy; <span id="year"></span> Photographer. All rights reserved.</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
